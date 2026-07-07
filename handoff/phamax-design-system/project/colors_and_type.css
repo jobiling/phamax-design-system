@@ -1,0 +1,183 @@
+/* ============================================================
+   phamax — Colors & Type foundations
+   ============================================================ */
+
+/* Nearest Google Font match for the logo/site wordmark.
+   The live site uses a geometric humanist sans with a double-
+   storey 'a' and low x-height — "Karla" is a close match.
+   The body copy on phamax.ch is set in a DIN-like sans — we
+   pair Karla with "DM Sans" for UI/body.
+   FLAG: if phamax has licensed web fonts, replace these @imports. */
+@import url('https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* ---------- BRAND COLOR ---------- */
+  --phamax-red:        #E12A26;   /* logo X — primary red */
+  --phamax-red-deep:   #7E1817;   /* logo X shadow — oxblood / brick */
+  --phamax-red-hover:  #C41F1C;   /* darker on hover */
+  --phamax-red-soft:   #FCE9E8;   /* tinted background */
+
+  --phamax-ink:        #171A2B;   /* dark navy card background (from site) */
+  --phamax-ink-2:      #222640;   /* raised navy surface */
+  --phamax-ink-soft:   #2E3350;
+
+  /* ---------- NEUTRALS ---------- */
+  --neutral-0:    #FFFFFF;
+  --neutral-50:   #F7F7F8;
+  --neutral-100:  #EEEEF1;
+  --neutral-200:  #DEDFE4;
+  --neutral-300:  #C3C5CE;
+  --neutral-400:  #9497A3;
+  --neutral-500:  #6B6E7C;
+  --neutral-600:  #4A4D5A;
+  --neutral-700:  #33353F;
+  --neutral-800:  #1E2028;
+  --neutral-900:  #0E0F14;
+  --neutral-950:  #000000;
+
+  /* ---------- SEMANTIC FG / BG ---------- */
+  --fg-1:         var(--neutral-900);   /* primary text */
+  --fg-2:         var(--neutral-700);   /* secondary text */
+  --fg-3:         var(--neutral-500);   /* tertiary / meta */
+  --fg-on-red:    #FFFFFF;
+  --fg-on-ink:    #FFFFFF;
+  --fg-on-ink-2:  #BFC2D1;
+
+  --bg-page:      #FFFFFF;
+  --bg-subtle:    #F4F4F6;              /* light gray panel from site */
+  --bg-muted:     var(--neutral-100);
+  --bg-inverse:   var(--phamax-ink);
+
+  /* ---------- ACCENT / STATE ---------- */
+  --accent:        var(--phamax-red);
+  --accent-hover:  var(--phamax-red-hover);
+  --accent-deep:   var(--phamax-red-deep);
+
+  --success: #1F8A4C;
+  --warning: #C77A00;
+  --danger:  #D0201C;   /* aligned with brand red */
+  --info:    #2A4DB8;
+
+  /* ---------- BORDER ---------- */
+  --border-subtle: var(--neutral-200);
+  --border-strong: var(--neutral-300);
+  --border-ink:    #2B2F47;
+
+  /* ---------- RADII ---------- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;    /* button default — site uses small radii */
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+
+  /* ---------- SPACING (4px grid) ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  /* ---------- SHADOWS / ELEVATION ---------- */
+  --shadow-xs: 0 1px 1px rgba(17,20,34,0.04);
+  --shadow-sm: 0 1px 3px rgba(17,20,34,0.06), 0 1px 2px rgba(17,20,34,0.04);
+  --shadow-md: 0 4px 10px rgba(17,20,34,0.07), 0 2px 4px rgba(17,20,34,0.05);
+  --shadow-lg: 0 14px 30px rgba(17,20,34,0.10), 0 4px 8px rgba(17,20,34,0.06);
+  --shadow-red: 0 10px 24px rgba(225, 42, 38, 0.25);
+
+  /* ---------- MOTION ---------- */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);   /* @kind other */
+  --ease-emphasis: cubic-bezier(0.2, 0.6, 0, 1); /* @kind other */
+  --dur-fast:  120ms;  /* @kind other */
+  --dur-base:  200ms;  /* @kind other */
+  --dur-slow:  360ms;  /* @kind other */
+
+  /* ---------- TYPOGRAPHY FAMILIES ---------- */
+  --font-display: 'Karla', 'Helvetica Neue', Arial, sans-serif;
+  --font-body:    'DM Sans', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ---------- TYPE SCALE ---------- */
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 16px;
+  --text-md:   18px;
+  --text-lg:   20px;
+  --text-xl:   24px;
+  --text-2xl:  32px;
+  --text-3xl:  40px;
+  --text-4xl:  52px;
+  --text-5xl:  64px;
+
+  --lh-tight:  1.1;   /* @kind font */
+  --lh-snug:   1.25;  /* @kind font */
+  --lh-normal: 1.5;   /* @kind font */
+  --lh-loose:  1.7;   /* @kind font */
+
+  --tracking-tight:  -0.015em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.04em;
+  --tracking-ucase:  0.12em;   /* for small nav labels */
+}
+
+/* ============================================================
+   Semantic base elements
+   ============================================================ */
+
+html, body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--lh-normal);
+  color: var(--fg-1);
+  background: var(--bg-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  color: var(--fg-1);
+  letter-spacing: var(--tracking-tight);
+  margin: 0 0 var(--space-4);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+  text-wrap: pretty;
+}
+
+h1 { font-size: var(--text-4xl); font-weight: 800; }
+h2 { font-size: var(--text-3xl); font-weight: 700; }
+h3 { font-size: var(--text-2xl); font-weight: 700; }
+h4 { font-size: var(--text-xl);  font-weight: 700; }
+h5 { font-size: var(--text-lg);  font-weight: 700; }
+h6 { font-size: var(--text-md);  font-weight: 700; }
+
+p  { margin: 0 0 var(--space-4); color: var(--fg-2); line-height: var(--lh-normal); }
+
+/* The signature brand moment: a word in the headline turns red. */
+.accent-word { color: var(--phamax-red); }
+
+small      { font-size: var(--text-sm); color: var(--fg-3); }
+strong     { font-weight: 600; color: var(--fg-1); }
+code, pre  { font-family: var(--font-mono); font-size: 0.92em; }
+code       { background: var(--bg-muted); padding: 0.1em 0.35em; border-radius: var(--radius-sm); }
+
+/* Small all-caps nav labels — matches HOME / ACADEMY / ABOUT US */
+.eyebrow, .nav-link {
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: var(--tracking-ucase);
+  text-transform: uppercase;
+  color: var(--fg-1);
+}
+
+/* Dark surface inherits light text */
+.on-ink, .on-ink * { color: var(--fg-on-ink); }
+.on-ink p { color: var(--fg-on-ink-2); }
+
+::selection { background: var(--phamax-red); color: #fff; }
