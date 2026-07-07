@@ -1,0 +1,43 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Team Card" subtitle="Brushstroke portrait on ink" viewport="700x270" -->
+<html><head><meta charset="utf-8"><title>Team card</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 18px 22px; }
+  .card {
+    background: var(--phamax-ink); color: #fff;
+    padding: 24px; display: flex; gap: 18px; align-items: flex-start;
+    height: 230px;
+  }
+  .avatar {
+    position: relative; width: 96px; height: 96px; flex: 0 0 96px;
+  }
+  .brush {
+    position: absolute; inset: -6px -12px; background: var(--phamax-red);
+    clip-path: polygon(6% 30%, 18% 8%, 46% 4%, 78% 14%, 96% 42%, 92% 76%, 68% 98%, 28% 96%, 4% 72%);
+  }
+  .photo {
+    position: absolute; inset: 0; border-radius: 999px; overflow: hidden;
+    background: linear-gradient(160deg,#C9A383 0%, #8B6348 100%);
+    display: flex; align-items: flex-end; justify-content: center;
+    font-family: var(--font-display); font-weight: 700; color: #fff; font-size: 28px;
+    padding-bottom: 6px;
+  }
+  .info h4 { color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 18px; margin: 0 0 2px; }
+  .info .role { color: #BFC2D1; font-size: 13px; margin: 0 0 12px; }
+  .info p { color: #BFC2D1; font-size: 12.5px; line-height: 1.55; margin: 0; }
+</style></head>
+<body>
+<div class="card">
+  <div class="avatar">
+    <div class="brush"></div>
+    <div class="photo">DD</div>
+  </div>
+  <div class="info">
+    <h4>David Douek</h4>
+    <div class="role">Founder &amp; Chief Digital Officer</div>
+    <p>David has nearly two decades of experience in marketing across various industries and specializes in business strategy, project management, product strategy &amp; digital marketing support to B2B industries.</p>
+  </div>
+</div>
+</body></html>

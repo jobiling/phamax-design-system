@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- @dsCard group="Brand" name="X Mark" subtitle="Isolated X with pixel dispersion" viewport="700x220" -->
+<html><head><meta charset="utf-8"><title>X Mark</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="_card.css">
+<style>
+  .wrap { display: grid; grid-template-columns: 1.2fr 1fr 1fr; height: 220px; }
+  .pane { display: flex; align-items: center; justify-content: center; padding: 18px; position: relative; }
+  .pane + .pane { border-left: 1px solid var(--border-subtle); }
+  .pane img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .dark { background: var(--phamax-ink); border-color: var(--border-ink) !important; }
+  .caption {
+    position: absolute; bottom: 10px; left: 12px;
+    font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--fg-3);
+  }
+  .caption.on-dark { color: #6B6E7C; }
+</style></head>
+<body>
+<div class="wrap">
+  <div class="pane"><img src="../assets/phamax-x-mark.svg"><span class="caption">Large</span></div>
+  <div class="pane dark"><img src="../assets/phamax-x-mark.svg" style="max-height: 80px;"><span class="caption on-dark">On ink</span></div>
+  <div class="pane">
+    <img src="../assets/phamax-x-mark.svg" style="max-height: 32px;">
+    <span class="caption">Favicon / small</span>
+  </div>
+</div>
+</body></html>

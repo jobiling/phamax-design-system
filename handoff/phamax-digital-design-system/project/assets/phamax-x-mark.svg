@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3400 60 1500 1080" width="1500" height="1080">
+  
+  <path fill="#E12A26" d="M3496.427,250.304l196.943,1.682l137.936,217.087l240.801-387.098l210.408,1.685l-461.584,695.216L3496.427,250.304z"></path>
+  <path fill="#7E1817" d="M4121.351,935.437l-199.059-1.723L3822.148,775.61l-206.211,333.162l-208.434-3.527l424.176-636.987L4121.351,935.437z"></path>
+  
+  <rect x="4611.3" y="223.386" fill="#E12A26" width="96.248" height="96.246"></rect>
+  <rect x="4389.923" y="81.974" fill="#E12A26" width="96.252" height="96.245"></rect>
+  <rect x="4565.494" y="403.938" fill="#E12A26" width="96.25" height="96.251"></rect>
+  <rect x="4517.367" y="627.635" fill="#E12A26" width="96.25" height="96.251"></rect>
+  <rect x="4361.052" y="489.926" fill="#7E1817" width="76.996" height="76.996"></rect>
+  <rect x="4777.888" y="740.376" fill="#7E1817" width="76.998" height="76.996"></rect>
+  <rect x="4790.472" y="295.941" fill="#E12A26" width="51.828" height="51.827"></rect>
+  <rect x="4460.261" y="791.458" fill="#E12A26" width="51.828" height="51.826"></rect>
+  <rect x="4702.462" y="633.078" fill="#7E1817" width="51.83" height="51.824"></rect>
+  <rect x="4693.4" y="104.183" fill="#7E1817" width="51.828" height="51.825"></rect>
+  <rect x="4506.259" y="309.911" fill="#E12A26" width="51.832" height="51.829"></rect>
+  <rect x="4728.378" y="390.611" fill="#E12A26" width="153.996" height="154.001"></rect>
+</svg>

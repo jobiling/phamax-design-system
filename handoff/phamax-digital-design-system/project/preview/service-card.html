@@ -1,0 +1,21 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Service Card" subtitle="Icon + title + 2-sentence blurb" viewport="700x220" -->
+<html><head><meta charset="utf-8"><title>Service card</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="_card.css">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+  body { padding: 22px 28px; background: #F4F4F6; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
+  .svc { display: flex; flex-direction: column; gap: 8px; }
+  .svc .ico { color: var(--fg-1); }
+  .svc h4 { font-family: var(--font-display); font-weight: 700; font-size: 15px; color: var(--fg-1); margin: 4px 0 0; line-height: 1.25; }
+  .svc p  { font-family: var(--font-body); font-size: 12.5px; color: var(--fg-2); line-height: 1.5; margin: 0; }
+</style></head>
+<body>
+<div class="grid">
+  <div class="svc"><i data-lucide="git-fork" class="ico" width="24" height="24"></i><h4>Digital Audits &amp; Suggestions</h4><p>Evaluate content types and architectures. Then suggest actions to optimize digital strategies.</p></div>
+  <div class="svc"><i data-lucide="clipboard-check" class="ico" width="24" height="24"></i><h4>Agency Management &amp; Selection</h4><p>Evaluate and challenge agencies. Manage performance by setting the right KPIs.</p></div>
+</div>
+<script>lucide.createIcons();</script>
+</body></html>

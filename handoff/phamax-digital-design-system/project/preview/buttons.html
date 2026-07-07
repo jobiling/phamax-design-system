@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Buttons" subtitle="Primary · secondary · ghost · ink" viewport="700x220" -->
+<html><head><meta charset="utf-8"><title>Buttons</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 22px 26px; display: flex; flex-direction: column; gap: 14px; }
+  .row { display: flex; gap: 12px; align-items: center; }
+  button {
+    font-family: var(--font-display); font-weight: 700; font-size: 14px;
+    padding: 10px 20px; border-radius: 6px; border: none; cursor: pointer;
+    transition: all 160ms cubic-bezier(.2,0,0,1);
+  }
+  .primary   { background: var(--phamax-red); color: #fff; }
+  .primary.hover { background: #C41F1C; transform: translateY(-1px); box-shadow: 0 10px 24px rgba(225,42,38,.25); }
+  .primary.press { background: #C41F1C; transform: scale(.98); }
+  .secondary { background: #fff; color: var(--fg-1); border: 1px solid var(--border-strong); }
+  .ghost     { background: transparent; color: var(--fg-1); }
+  .ghost.hover { color: var(--phamax-red); }
+  .ink       { background: var(--phamax-ink); color: #fff; }
+  .tag { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); text-transform: uppercase; letter-spacing: .1em; }
+</style></head>
+<body>
+<div class="row"><button class="primary">How we do it</button><button class="primary hover">Hover</button><button class="primary press">Press</button><span class="tag">Primary · rest / hover / press</span></div>
+<div class="row"><button class="secondary">Learn more</button><button class="ghost">Schedule a call</button><button class="ghost hover">Hover</button><span class="tag">Secondary · Ghost</span></div>
+<div class="row"><button class="ink">Contact Us</button><span class="tag">Ink CTA · used on dark panels</span></div>
+</body></html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<!-- @dsCard group="Colors" name="Semantic Colors" subtitle="UI-only: success / warning / danger / info" viewport="700x180" -->
+<html><head><meta charset="utf-8"><title>Semantic Colors</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="_card.css">
+<style>
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 18px; }
+  .s { border: 1px solid var(--border-subtle); border-radius: 8px; overflow: hidden; }
+  .bar { height: 36px; }
+  .meta { padding: 10px 12px; }
+  .k { font-family: var(--font-display); font-weight: 700; font-size: 13px; }
+  .v { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); display: block; margin-top: 2px; }
+  .note { padding: 0 18px 16px; font-family: var(--font-body); font-size: 12px; color: var(--fg-3); line-height: 1.45; }
+</style></head>
+<body>
+<div class="grid">
+  <div class="s"><div class="bar" style="background:#1F8A4C"></div><div class="meta"><span class="k">Success</span><span class="v">#1F8A4C</span></div></div>
+  <div class="s"><div class="bar" style="background:#C77A00"></div><div class="meta"><span class="k">Warning</span><span class="v">#C77A00</span></div></div>
+  <div class="s"><div class="bar" style="background:#D0201C"></div><div class="meta"><span class="k">Danger</span><span class="v">#D0201C</span></div></div>
+  <div class="s"><div class="bar" style="background:#2A4DB8"></div><div class="meta"><span class="k">Info</span><span class="v">#2A4DB8</span></div></div>
+</div>
+<div class="note">Used only for UI affordances (toasts, validation). They never appear in marketing surfaces — the brand is two reds + ink + neutrals.</div>
+</body></html>

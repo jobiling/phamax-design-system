@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- @dsCard group="Components" name="Form Inputs" subtitle="Text · select · focus · error" viewport="700x280" -->
+<html><head><meta charset="utf-8"><title>Form inputs</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 22px 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  label { font-family: var(--font-display); font-weight: 700; font-size: 12px; color: var(--fg-2); letter-spacing: .04em; }
+  input, select, textarea {
+    font-family: var(--font-body); font-size: 14px; color: var(--fg-1);
+    padding: 10px 12px; border: 1px solid var(--border-strong); border-radius: 6px;
+    background: #fff; outline: none;
+  }
+  input:focus { border-color: var(--phamax-red); box-shadow: 0 0 0 3px rgba(225,42,38,.15); }
+  .hint { font-family: var(--font-body); font-size: 11px; color: var(--fg-3); }
+  .err  { border-color: var(--phamax-red) !important; }
+  .err-msg { font-family: var(--font-body); font-size: 11px; color: var(--phamax-red); }
+</style></head>
+<body>
+<div class="field"><label>Full name</label><input placeholder="Jane Müller" value="David Douek"></div>
+<div class="field"><label>Email</label><input placeholder="you@company.com" style="border-color:var(--phamax-red); box-shadow: 0 0 0 3px rgba(225,42,38,.15)"><span class="hint">Focused</span></div>
+<div class="field"><label>Company</label><input placeholder="Pharma Co."></div>
+<div class="field"><label>Service interest</label><select><option>Digital Audit</option><option>Omnichannel Strategy</option></select></div>
+<div class="field" style="grid-column:1/-1"><label>Message</label><input class="err" value="missing details"><span class="err-msg">Please share a brief description of your goal.</span></div>
+</body></html>

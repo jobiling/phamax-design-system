@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- @dsCard group="Spacing" name="Shadow System" subtitle="5-step elevation + red CTA glow" viewport="700x200" -->
+<html><head><meta charset="utf-8"><title>Shadows</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 30px 32px; background: #F7F7F8; }
+  .row { display: flex; gap: 22px; justify-content: space-between; }
+  .s { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+  .box { width: 82px; height: 82px; background: #fff; border-radius: 10px; }
+  .lbl { font-family: var(--font-display); font-weight: 700; font-size: 12px; }
+  .val { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); }
+  .b-xs { box-shadow: 0 1px 1px rgba(17,20,34,.04); }
+  .b-sm { box-shadow: 0 1px 3px rgba(17,20,34,.06), 0 1px 2px rgba(17,20,34,.04); }
+  .b-md { box-shadow: 0 4px 10px rgba(17,20,34,.07), 0 2px 4px rgba(17,20,34,.05); }
+  .b-lg { box-shadow: 0 14px 30px rgba(17,20,34,.10), 0 4px 8px rgba(17,20,34,.06); }
+  .b-red { box-shadow: 0 10px 24px rgba(225,42,38,.25); background: var(--phamax-red); }
+</style></head>
+<body>
+<div class="row">
+  <div class="s"><div class="box b-xs"></div><span class="lbl">xs</span><span class="val">hairline</span></div>
+  <div class="s"><div class="box b-sm"></div><span class="lbl">sm</span><span class="val">resting</span></div>
+  <div class="s"><div class="box b-md"></div><span class="lbl">md</span><span class="val">hover</span></div>
+  <div class="s"><div class="box b-lg"></div><span class="lbl">lg</span><span class="val">modal</span></div>
+  <div class="s"><div class="box b-red"></div><span class="lbl">red</span><span class="val">CTA hover</span></div>
+</div>
+</body></html>

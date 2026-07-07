@@ -1,0 +1,26 @@
+<!doctype html>
+<!-- @dsCard group="Brand" name="Iconography" subtitle="Lucide set — substituted; awaiting originals" viewport="700x200" -->
+<html><head><meta charset="utf-8"><title>Iconography</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="_card.css">
+<script src="https://unpkg.com/lucide@latest"></script>
+<style>
+  body { padding: 22px 28px; }
+  .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px 14px; }
+  .i { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .i i { color: var(--fg-1); }
+  .i span { font-family: var(--font-mono); font-size: 9.5px; color: var(--fg-3); text-align: center; }
+  .note { margin-top: 14px; font-family: var(--font-body); font-size: 11.5px; color: var(--fg-3); line-height: 1.5; }
+</style></head>
+<body>
+<div class="grid">
+  <div class="i"><i data-lucide="git-fork"        width="26" height="26"></i><span>git-fork</span></div>
+  <div class="i"><i data-lucide="shopping-cart"   width="26" height="26"></i><span>shopping-cart</span></div>
+  <div class="i"><i data-lucide="bar-chart-3"     width="26" height="26"></i><span>bar-chart-3</span></div>
+  <div class="i"><i data-lucide="clipboard-check" width="26" height="26"></i><span>clipboard-check</span></div>
+  <div class="i"><i data-lucide="target"          width="26" height="26"></i><span>target</span></div>
+  <div class="i"><i data-lucide="presentation"    width="26" height="26"></i><span>presentation</span></div>
+</div>
+<div class="note">Lucide · 2px stroke · 24px grid · substituted until phamax ships its own icon SVGs. No emoji, no unicode glyphs.</div>
+<script>lucide.createIcons();</script>
+</body></html>

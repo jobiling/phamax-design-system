@@ -1,0 +1,35 @@
+/* Shared styles for preview cards.
+   All preview cards import colors_and_type.css then this file. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: var(--fg-1);
+  font-family: var(--font-body);
+  overflow: hidden;
+}
+
+.card {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card-label {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+}
+
+.mono-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--fg-3);
+}
